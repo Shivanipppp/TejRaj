@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | TejRaj Consultancy Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">TejRaj Consultancy</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="jobs.html" class="active">Careers</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Find Your Next Opportunity</h1>
+                <p>Search for open positions and start your career journey with us.</p>
+            </div>
+        </section>
+
+        <section class="job-search-section">
+            <div class="container">
+                <div class="search-filters">
+                    <input type="text" id="job-search-input" placeholder="Search by job title or keyword...">
+                    <select id="location-filter">
+                        <option value="all">All Locations</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Remote">Remote</option>
+                    </select>
+                </div>
+
+                <div id="job-listings">
+                    <div class="job-card" data-title="IT Help Desk Technician" data-location="Pune">
+                        <div class="job-card-header">
+                            <h3>IT Help Desk Technician</h3>
+                            <p class="job-location">Pune</p>
+                        </div>
+                        <p class="job-description">Provide first-level technical support to end-users for hardware,
+                            software, and network issues. Excellent communication skills required.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Junior Software Developer (Java/Python)"
+                        data-location="Bengaluru">
+                        <div class="job-card-header">
+                            <h3>Junior Software Developer (Java/Python)</h3>
+                            <p class="job-location">Bengaluru</p>
+                        </div>
+                        <p class="job-description">Entry-level role for computer science graduates. Write and debug code
+                            under the guidance of senior developers. Contribute to software design and testing.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Data Analyst Trainee" data-location="Hyderabad">
+                        <div class="job-card-header">
+                            <h3>Data Analyst Trainee</h3>
+                            <p class="job-location">Hyderabad</p>
+                        </div>
+                        <p class="job-description">Learn to collect, process, and perform statistical analyses of data.
+                            Create dashboards and reports to provide business insights.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="System Administrator" data-location="Mumbai">
+                        <div class="job-card-header">
+                            <h3>System Administrator</h3>
+                            <p class="job-location">Mumbai</p>
+                        </div>
+                        <p class="job-description">Responsible for installing, configuring, and maintaining server
+                            infrastructure, networks, and storage systems to ensure high availability.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="AI / Machine Learning Engineer" data-location="Bengaluru">
+                        <div class="job-card-header">
+                            <h3>AI / Machine Learning Engineer</h3>
+                            <p class="job-location">Bengaluru</p>
+                        </div>
+                        <p class="job-description">Design and develop machine learning models and algorithms. Work with
+                            large datasets to train, test, and deploy AI solutions.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Senior Software Engineer (Full Stack)" data-location="Remote">
+                        <div class="job-card-header">
+                            <h3>Senior Software Engineer (Full Stack)</h3>
+                            <p class="job-location">Remote</p>
+                        </div>
+                        <p class="job-description">Lead the development of web applications, working on both front-end
+                            and back-end components. Mentor junior developers and drive technical architecture.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Cloud Solutions Architect" data-location="Pune">
+                        <div class="job-card-header">
+                            <h3>Cloud Solutions Architect</h3>
+                            <p class="job-location">Pune</p>
+                        </div>
+                        <p class="job-description">Design and oversee the cloud computing strategy, including designing,
+                            managing, and maintaining cloud applications on platforms like AWS or Azure.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Director of Artificial Intelligence" data-location="Bengaluru">
+                        <div class="job-card-header">
+                            <h3>Director of Artificial Intelligence</h3>
+                            <p class="job-location">Bengaluru</p>
+                        </div>
+                        <p class="job-description">Lead the AI department's strategic vision. Oversee research and
+                            development of new AI technologies and manage the entire AI project portfolio.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Mechanical Engineering Intern" data-location="Pune">
+                        <div class="job-card-header">
+                            <h3>Mechanical Engineering Intern</h3>
+                            <p class="job-location">Pune</p>
+                        </div>
+                        <p class="job-description">Entry-level internship for students. Assist with CAD drawings,
+                            product testing, and supporting senior engineers on various projects.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Mechanical Technician" data-location="Mumbai">
+                        <div class="job-card-header">
+                            <h3>Mechanical Technician</h3>
+                            <p class="job-location">Mumbai</p>
+                        </div>
+                        <p class="job-description">Hands-on role involving the assembly, maintenance, and repair of
+                            industrial machinery and mechanical systems. Diploma or ITI required.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Junior Mechanical Engineer" data-location="Pune">
+                        <div class="job-card-header">
+                            <h3>Junior Mechanical Engineer</h3>
+                            <p class="job-location">Pune</p>
+                        </div>
+                        <p class="job-description">Graduate-level position. Create and develop detailed designs for
+                            mechanical components and systems using CAD software like SolidWorks or AutoCAD.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Senior Mechanical Design Engineer" data-location="Bengaluru">
+                        <div class="job-card-header">
+                            <h3>Senior Mechanical Design Engineer</h3>
+                            <p class="job-location">Bengaluru</p>
+                        </div>
+                        <p class="job-description">Lead complex design projects from concept to production. Requires 5+
+                            years of experience in product design and finite element analysis (FEA).</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Mechanical Project Manager" data-location="Hyderabad">
+                        <div class="job-card-header">
+                            <h3>Mechanical Project Manager</h3>
+                            <p class="job-location">Hyderabad</p>
+                        </div>
+                        <p class="job-description">Manage the entire lifecycle of mechanical engineering projects,
+                            including budgeting, scheduling, and coordinating with cross-functional teams.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Electrical Helper / Wireman" data-location="Ahmedabad">
+                        <div class="job-card-header">
+                            <h3>Electrical Helper / Wireman</h3>
+                            <p class="job-location">Ahmedabad</p>
+                        </div>
+                        <p class="job-description">Assist licensed electricians with wiring, installation of fixtures,
+                            and general electrical tasks on construction and industrial sites.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Electrical Engineering Trainee" data-location="Chennai">
+                        <div class="job-card-header">
+                            <h3>Electrical Engineering Trainee</h3>
+                            <p class="job-location">Chennai</p>
+                        </div>
+                        <p class="job-description">Entry-level role for engineering graduates. Learn to design,
+                            maintain, and repair electrical control, wiring, and lighting systems.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Automation & PLC Engineer" data-location="Bengaluru">
+                        <div class="job-card-header">
+                            <h3>Automation & PLC Engineer</h3>
+                            <p class="job-location">Bengaluru</p>
+                        </div>
+                        <p class="job-description">Develop and program PLC (Programmable Logic Controllers) and SCADA
+                            systems for industrial automation and process control.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Senior Power Systems Engineer" data-location="Remote">
+                        <div class="job-card-header">
+                            <h3>Senior Power Systems Engineer</h3>
+                            <p class="job-location">Remote</p>
+                        </div>
+                        <p class="job-description">Analyze and design high-voltage electrical power distribution
+                            systems, ensuring reliability and efficiency. Experience with ETAP is a plus.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Head of Electrical Engineering" data-location="Mumbai">
+                        <div class="job-card-header">
+                            <h3>Head of Electrical Engineering</h3>
+                            <p class="job-location">Mumbai</p>
+                        </div>
+                        <p class="job-description">Lead the entire electrical engineering department. Responsible for
+                            strategic planning, team management, and final approval of all major projects.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Lab Technician / Chemical Helper" data-location="Ahmedabad">
+                        <div class="job-card-header">
+                            <h3>Lab Technician / Chemical Helper</h3>
+                            <p class="job-location">Ahmedabad</p>
+                        </div>
+                        <p class="job-description">Assist chemical engineers in a laboratory setting. Prepare chemical
+                            solutions, perform routine tests, and maintain lab equipment.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Chemical Plant Operator" data-location="Hyderabad">
+                        <div class="job-card-header">
+                            <h3>Chemical Plant Operator</h3>
+                            <p class="job-location">Hyderabad</p>
+                        </div>
+                        <p class="job-description">Operate and monitor equipment, control chemical processes, and ensure
+                            plant operations run safely and efficiently according to procedures.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Process Safety Engineer" data-location="Chennai">
+                        <div class="job-card-header">
+                            <h3>Process Safety Engineer</h3>
+                            <p class="job-location">Chennai</p>
+                        </div>
+                        <p class="job-description">Identify and analyze potential hazards in chemical processes. Develop
+                            safety protocols and ensure compliance with all safety regulations.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Senior Chemical Engineer" data-location="Mumbai">
+                        <div class="job-card-header">
+                            <h3>Senior Chemical Engineer</h3>
+                            <p class="job-location">Mumbai</p>
+                        </div>
+                        <p class="job-description">Lead a team in designing and developing chemical manufacturing
+                            processes. Responsible for process optimization and new technology implementation.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <div class="job-card" data-title="Chemical Plant Director" data-location="Ahmedabad">
+                        <div class="job-card-header">
+                            <h3>Chemical Plant Director</h3>
+                            <p class="job-location">Ahmedabad</p>
+                        </div>
+                        <p class="job-description">Ultimate responsibility for the entire plant's operations, including
+                            production, safety, financial performance, and strategic direction.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSepAY4HXdxVSvcDMh6oA2NITnSxz1xB63iLTsf0lz_li9yTaQ/viewform?usp=dialog" target="_blank"
+                            class="btn job-apply-btn">Apply Now</a>
+                    </div>
+
+                    <p id="no-results-message" style="display: none; text-align: center; margin-top: 2rem;">No jobs
+                        found matching your criteria.</p>
+                </div>
+            </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TejRaj Consultancy Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <div class="floating-social-links">
+        <a href="https://wa.me/917620853229" target="_blank" aria-label="Chat on WhatsApp" class="whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.linkedin.com/company/107836572/admin/dashboard/" target="_blank"
+            aria-label="Visit our LinkedIn page" class="linkedin-icon">
+            <i class="fab fa-linkedin"></i>
+        </a>
+    </div>
+
+</body>
+
+</html>
